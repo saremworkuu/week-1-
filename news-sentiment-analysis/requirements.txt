@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+textblob
+vaderSentiment
+yfinance
+TA-Lib  # ta-lib (PyPI package name)
+jupyter
+pytest
